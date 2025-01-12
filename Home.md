@@ -3,10 +3,9 @@ Welcome to the StellarView wiki!
 # Info
 Stellar View is a mod that makes your sky look just a bit better while keeping the Vanilla feeling.
 
-# Frequently Asked Questions (FAQ)
+## Topics
+Here are some of the topics this wiki offers:
 
-
-# Resourcepacks
-
-
-# Modding
+* [Frequently Asked Questions (FAQ)](https://github.com/Povstalec/StellarView/wiki/Frequently-Asked-Questions)
+* Resourcepacks
+* Modding
